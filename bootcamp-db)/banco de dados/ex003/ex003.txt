@@ -1,0 +1,18 @@
+use blog; // cria ou seleciona o banco de dados "blog"
+db.createCollection("posts");
+
+db.posts.insertOne({
+  titulo: "Primeiro post",
+  autor: "Luandson Duarte",
+  conteudo: "Este é o primeiro post do meu blog usando MongoDB."
+});
+
+db.posts.insertOne({
+  titulo: "Segundo post",
+  autor: "Luandson Duarte",
+  conteudo: "Este é um post demonstrando o schema flexível do MongoDB.",
+  tags: ["nosql", "flexivel"]
+});
+
+
+db.posts.find().pretty();
